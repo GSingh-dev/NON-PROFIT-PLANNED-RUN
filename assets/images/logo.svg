@@ -1,0 +1,8 @@
+<svg width="220" height="44" viewBox="0 0 220 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="218" height="42" rx="12" fill="#0F172A" stroke="#E5E7EB" stroke-width="2"/>
+  <circle cx="26" cy="22" r="10" fill="#2563EB"/>
+  <path d="M22 22l3 3 7-7" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="27" fill="white" font-size="16" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-weight="700">
+    UFV FUN-RUN
+  </text>
+</svg>

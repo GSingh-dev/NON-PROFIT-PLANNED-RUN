@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join / Contact — UFV Fun-Run</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/images/logo.svg" alt="UFV Fun-Run logo" height="44">
+    </a>
+    <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">☰ Menu</button>
+    <nav id="site-nav" class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">App Features</a>
+      <a href="ethics.html">Ethics</a>
+      <a href="impact.html">Community Impact</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn" href="contact.html" aria-current="page">Join / Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-header">
+      <h1>Join the Run Club</h1>
+      <p>Get updates, volunteer, or register interest in the app launch.</p>
+    </header>
+
+    <section class="section">
+      <form id="join-form" class="form">
+        <label>
+          Full Name
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          UFV Email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          I am a…
+          <select name="role" required>
+            <option value="">Select one</option>
+            <option>Student</option>
+            <option>Employee</option>
+            <option>Alumni</option>
+            <option>Community Member</option>
+          </select>
+        </label>
+
+        <label>
+          Interests
+          <div class="checkboxes">
+            <label><input type="checkbox" name="interests" value="runner" /> Join Saturday runs</label>
+            <label><input type="checkbox" name="interests" value="app" /> Test the app</label>
+            <label><input type="checkbox" name="interests" value="volunteer" /> Volunteer</label>
+            <label><input type="checkbox" name="interests" value="donate" /> Help fundraising</label>
+          </div>
+        </label>
+
+        <label>
+          Message (optional)
+          <textarea name="message" rows="4"></textarea>
+        </label>
+
+        <button class="btn" type="submit">Submit</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>UFV Student Fun-Run App — Join / Contact</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UFV Student Fun-Run App</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/images/logo.svg" alt="UFV Fun-Run logo" height="44">
+    </a>
+
+    <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false">
+      ☰ Menu
+    </button>
+
+    <nav id="site-nav" class="site-nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">App Features</a>
+      <a href="ethics.html">Ethics</a>
+      <a href="impact.html">Community Impact</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn" href="contact.html">Join / Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1>Student Fun-Run / Run-Club App</h1>
+        <p>
+          A UFV non-profit Saturday run club + app to help our community get fit,
+          build friendships, and raise funds for UFV students.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="contact.html">Get Updates / Join</a>
+          <a class="btn-outline" href="about.html">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AGENDA WINDOW -->
+    <section class="section agenda">
+      <div class="container">
+        <div class="agenda-wrapper">
+          <!-- Left column: title, intro, and dots -->
+          <div class="agenda-left">
+            <span class="agenda-tag">Project Agenda</span>
+            <h2 class="agenda-intro">What the UFV Fun-Run is really about</h2>
+            <p>It's not just a fitness app. It's a combination of health, community, ethics, and student support—all working together.</p>
+            
+            <div class="agenda-dots">
+              <button class="agenda-dot is-active" data-agenda-target="0" aria-label="Health & weekly habits">
+                <span class="dot-label">Health</span>
+              </button>
+              <button class="agenda-dot" data-agenda-target="1" aria-label="Community & belonging">
+                <span class="dot-label">Community</span>
+              </button>
+              <button class="agenda-dot" data-agenda-target="2" aria-label="Ethical by design">
+                <span class="dot-label">Ethics</span>
+              </button>
+              <button class="agenda-dot" data-agenda-target="3" aria-label="Support UFV students">
+                <span class="dot-label">Students</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right column: animated slides -->
+          <div class="agenda-right">
+            <article class="agenda-slide is-active" data-agenda-index="0">
+              <h3>Health & Weekly Habits</h3>
+              <p>Weekly Saturday runs designed for all fitness levels, building healthy habits and consistent exercise routines.</p>
+              <ul>
+                <li>Gentle, realistic tracking—not punitive</li>
+                <li>Beginner and advanced routes available</li>
+                <li>Progress dashboards and personal streaks</li>
+              </ul>
+            </article>
+
+            <article class="agenda-slide" data-agenda-index="1">
+              <h3>Community & Belonging</h3>
+              <p>Running as a shared social ritual, mixing UFV students, employees, alumni, and community members.</p>
+              <ul>
+                <li>Create lasting friendships across departments</li>
+                <li>Supportive, non-judgmental environment</li>
+                <li>Weekly goals and group challenges</li>
+              </ul>
+            </article>
+
+            <article class="agenda-slide" data-agenda-index="2">
+              <h3>Ethical by Design</h3>
+              <p>Built on the 9.5 ethical theories from CIS485: respecting privacy, autonomy, fairness, and community benefit.</p>
+              <ul>
+                <li>Transparent data practices & user consent</li>
+                <li>No exploitation or manipulation tactics</li>
+                <li>Inclusive design for all abilities</li>
+              </ul>
+            </article>
+
+            <article class="agenda-slide" data-agenda-index="3">
+              <h3>Profits Support UFV Students</h3>
+              <p>Non-profit model ensures any revenue directly supports UFV students and stakeholders, not external shareholders.</p>
+              <ul>
+                <li>Reinvest funds into student scholarships</li>
+                <li>Community-first decision making</li>
+                <li>Long-term sustainability over quick gains</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK OVERVIEW -->
+    <section class="section">
+      <div class="container grid-3">
+        <article class="card">
+          <img src="assets/icons/run.svg" alt="Run icon" width="48" height="48">
+          <h2>What it is</h2>
+          <p>
+            A planned UFV run club and companion mobile app tracking a weekly Saturday run.
+          </p>
+        </article>
+
+        <article class="card">
+          <img src="assets/icons/community.svg" alt="Community icon" width="48" height="48">
+          <h2>Who it’s for</h2>
+          <p>UFV students, employees, alumni, and stakeholders in our community.</p>
+        </article>
+
+        <article class="card">
+          <img src="assets/icons/ethics.svg" alt="Impact icon" width="48" height="48">
+          <h2>Why it matters</h2>
+          <p>
+            Healthier people, stronger community ties, and profits that support UFV students.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TEASER OF FEATURES -->
+    <section class="section alt">
+      <div class="container">
+        <h2>App Features (Preview)</h2>
+        <ul class="feature-list">
+          <li>Track your Saturday run progress all year</li>
+          <li>Sync with phones and smartwatches</li>
+          <li>Challenge friends & join friendly weekly goals</li>
+          <li>Optional “friendly betting” for motivation (non-profit focused)</li>
+        </ul>
+        <a href="features.html" class="btn-outline">See all features</a>
+      </div>
+    </section>
+
+    <!-- ETHICS TEASER -->
+    <section class="section">
+      <div class="container">
+        <h2>Built to be Ethical</h2>
+        <p>
+          We use the 9.5 ethical theories from CIS485 to show why this app is fair,
+          community-first, and better than traditional fundraising/exercise programs.
+        </p>
+        <a class="btn" href="ethics.html">Read the Ethics Argument</a>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="section cta">
+      <div class="container">
+        <h2>Ready to run with us?</h2>
+        <p>Join the club, get updates, or volunteer to help launch the project.</p>
+        <a class="btn" href="contact.html">Join / Contact</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>UFV Student Fun-Run App — Non-profit community project.</p>
+    </div>
+  </footer>
+</body>
+</html>
